@@ -17,6 +17,13 @@ We will use a rough version of git flow as our git workflow. For more about git 
 There's a git-flow library out there to help you implement the workflow. Here's how to set it up: 
 TODO
 
+If you're looking for an issue to work on, check for issues with the "Help Wanted" tag, or ask around in the slack channel. Or, you can look through issues by order of priority. Here's what each priority label means:
+1. P0: Absolutely urgent. Usually major bugs that should be hotfixed or super crucial features. Usually a "drop everything and work on this" type of issue
+2. P1: Generally the most important issues people should be working on, outside of one off P0s
+3. P2: Major/Core issues
+4: P3: Would be nice to haves
+5: P4: Nice idea, but no immediate intent to have anyone work on it.
+
 # Coding style:
 Here are the style conventions we follow:
 * Python - PEP8 https://www.python.org/dev/peps/pep-0008/
