@@ -35,4 +35,4 @@ Unless there's an explicit reason not to, you should write tests for code you co
 * Python/Django - doctests, or unittests. For tests touching our db, django has their own module based on unites.
 * React/Redux/Frontend - TBD
 
-In general, just please follow general best practices. If you don't know what that means, this is a good book to read: https://www.amazon.ca/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882. Commenting code is OK, but might be a sign that your code isn't clear enough.
+In general, just please follow general best practices. If you don't know what that means, this is a good book to read: https://www.amazon.ca/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882.
